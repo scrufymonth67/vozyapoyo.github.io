@@ -1,0 +1,333 @@
+/*==========================
+        ESTILO GENERAL
+==========================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    background:#FFC1FF;
+
+    color:#2D2D2D;
+
+    padding:40px;
+
+    line-height:1.8;
+}
+
+/*==========================
+        CONTENEDOR
+==========================*/
+
+section{
+
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+
+    background:#FFF9FF;
+
+    padding:45px;
+
+    border-radius:25px;
+
+    box-shadow:0 15px 40px rgba(186,85,211,.20);
+
+}
+
+/*==========================
+         TITULOS
+==========================*/
+
+h1{
+
+    color:#8A2BE2;
+
+    text-align:center;
+
+    font-size:50px;
+
+    font-weight:700;
+
+    margin-bottom:30px;
+
+}
+
+h2{
+
+    color:#9932CC;
+
+    font-size:34px;
+
+    font-weight:600;
+
+    margin:35px 0 20px;
+
+}
+
+h3{
+
+    color:#444;
+
+    font-size:22px;
+
+    font-weight:400;
+
+    margin:18px 0;
+
+}
+
+h4{
+
+    color:#555;
+
+    font-size:18px;
+
+    font-weight:400;
+
+    margin-bottom:20px;
+
+}
+
+/*==========================
+      EFECTO AL PASAR
+      EL CURSOR
+==========================*/
+
+h1:hover,
+h2:hover,
+h3:hover,
+h4:hover{
+
+    background:#FFD8FF;
+
+    border:2px solid #C86BFA;
+
+    border-left:8px solid #9932CC;
+
+    border-radius:15px;
+
+    padding:12px 18px;
+
+    transition:.35s;
+
+    box-shadow:0 8px 20px rgba(153,50,204,.25);
+
+    cursor:pointer;
+
+}
+
+/*==========================
+        IMAGENES
+==========================*/
+
+img{
+
+    display:block;
+
+    width:75%;
+    max-width:700px;
+
+    margin:30px auto;
+
+    border-radius:20px;
+
+    border:5px solid #D291FF;
+
+    box-shadow:0 10px 25px rgba(153,50,204,.20);
+
+    transition:.4s;
+
+}
+
+img:hover{
+
+    transform:scale(1.03);
+
+    border-color:#9932CC;
+
+    box-shadow:0 15px 35px rgba(153,50,204,.35);
+
+}
+
+/*==========================
+       SCROLL
+==========================*/
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#FFE8FF;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#C86BFA;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#9932CC;
+
+}
+
+/*==========================
+      SELECCIÓN
+==========================*/
+
+::selection{
+
+    background:#C86BFA;
+
+    color:white;
+
+}
+body{
+
+    background:#FFC1FF;
+    font-family:'Poppins',sans-serif;
+    color:#2D2D2D;
+    padding:40px;
+    overflow-x:hidden;
+    position:relative;
+
+}
+
+/* Círculo superior */
+
+body::before{
+
+    content:"";
+
+    position:fixed;
+
+    width:450px;
+    height:450px;
+
+    background:#FFDFFF;
+
+    border-radius:50%;
+
+    top:-180px;
+    left:-150px;
+
+    filter:blur(40px);
+
+    z-index:-1;
+
+}
+
+/* Círculo inferior */
+
+body::after{
+
+    content:"";
+
+    position:fixed;
+
+    width:500px;
+    height:500px;
+
+    background:#E6B8FF;
+
+    border-radius:50%;
+
+    bottom:-220px;
+    right:-180px;
+
+    filter:blur(50px);
+
+    z-index:-1;
+
+}
+/*==========================
+     PATRÓN DE FLORES
+==========================*/
+
+
+.top{
+
+    top:0;
+
+    clip-path:ellipse(70% 100% at 50% 0%);
+
+}
+
+.bottom{
+
+    bottom:0;
+
+    clip-path:ellipse(70% 100% at 50% 100%);
+
+}
+.wave{
+
+    position:fixed;
+
+    width:100%;
+
+    height:180px;
+
+    background:rgba(255,255,255,.35);
+
+    z-index:-1;
+
+}
+.flores{
+
+    position:fixed;
+
+    inset:0;
+
+    z-index:-1;
+
+    pointer-events:none;
+
+    opacity:.12;
+
+    background-image:url("flor.png");
+
+    background-size:70px;
+
+    background-repeat:repeat;
+
+}
+.imagen-grande{
+
+    display:block;
+
+    width:100%;
+
+    max-width:1500px;
+
+    height:auto;
+
+    margin:50px auto;
+
+    border-radius:30px;
+
+    box-shadow:0 13px 40px rgba(0,0,0,.30);
+
+    transition:.4s;
+
+}
+
+.imagen-grande:hover{
+
+    transform:scale(2.03);
+
+}
